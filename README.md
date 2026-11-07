@@ -20,7 +20,7 @@ What I enjoy most in a project is understanding how the pieces fit together, fro
   <img src="https://skillicons.dev/icons?i=python,java,kotlin,c,mysql,git,github,idea,androidstudio" />
 </p>
 
-### 📂 Projects worth a look
+### 📂 Uni Projects 
 
 **[BrainBank](https://github.com/giuliamencaccini/BrainBank)** · *Java · JavaFX · MySQL · Maven*<br/>
 A platform where university students find tutors, book lessons and track their progress.
