@@ -12,7 +12,6 @@
 
 I graduated in Computer Engineering at the University of Rome Tor Vergata, where I'm now attending the MSc in Artificial Intelligence and Data Engineering.
 
-What I enjoy most in a project is understanding how the pieces fit together, from the data model to the application on top of it.
 
 ### 🛠️ My toolbox
 
